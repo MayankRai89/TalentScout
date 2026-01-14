@@ -18,6 +18,9 @@ In this project I built a AI-Powered Hiring Assistance chatbot the helps in the 
 ### Access it from the streamlit cloud(free tier) 
 Link:https://talentscoutgit-ysduempr3g8z7zxa5uqftr.streamlit.app/
 
+### Access demo video link 
+Link: https://drive.google.com/file/d/1fiMfOZjl83NKJT3e6VsYXufyQ7am00pl/view?usp=drive_link
+
 ## Installation Instructions:
 Follow the steps to set up the project locally:
 
